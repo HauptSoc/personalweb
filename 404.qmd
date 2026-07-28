@@ -1,0 +1,10 @@
+---
+pagetitle: "404"
+#about: jolla #for centering
+toc: false
+---
+
+# 404 - Page not found
+
+Seems like the page you were looking for does not exist anymore → let's go [***home***](index.qmd)
+
