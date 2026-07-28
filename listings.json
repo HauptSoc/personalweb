@@ -1,0 +1,24 @@
+[
+  {
+    "listing": "/features/index.html",
+    "items": [
+      "/features/listings/index.html",
+      "/features/customization/index.html",
+      "/features/typography/index.html",
+      "/features/markdown/index.html",
+      "/features/academics/index.html",
+      "/features/banners/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/features/listings/index.html",
+      "/features/customization/index.html",
+      "/features/typography/index.html",
+      "/features/markdown/index.html",
+      "/features/academics/index.html",
+      "/features/banners/index.html"
+    ]
+  }
+]
